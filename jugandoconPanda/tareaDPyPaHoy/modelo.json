@@ -1,0 +1,18 @@
+{
+  "pais": "nombre",
+  "Cantidad_Estados": 2, //lsita esta cosa
+  "Lista_Estados":[
+      {
+        "nombre_estado":"nombreEs",
+        "poblacion_total_estado": 2,
+        "condados":[
+        {
+          "nombre_condado":"nombreC",
+          "poblacion_total_condado":3,
+          "censusTrack": 2
+        }
+      ]
+    }
+
+  ]
+}

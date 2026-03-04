@@ -1,0 +1,6 @@
+id_animal;nombre;especie;fechanacimiento;sexo;peso_kg
+101;Bambi;Ciervo;2022-05-15;M;85.2
+102;Nala;Leona;2021-03-20;F;130.0
+103;Rocky;Perro (Labrador);2023-09-10;M;30.1
+201;Pio;Loro;2020-11-01;M;0.4
+301;Moby;Ballena Azul;2010-01-01;M;150000.0
